@@ -1,4 +1,4 @@
-# 3: DML Commands
+# 2: DML Commands
 
 ## AIM
 To study and implement DML (Data Manipulation Language) commands.
