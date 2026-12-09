@@ -1,4 +1,4 @@
-# 6: Joins
+# 5: Joins
 
 ## AIM
 To study and implement different types of joins.
