@@ -1,4 +1,4 @@
-# 5: Subqueries and Views
+# 4: Subqueries and Views
 
 ## AIM
 To study and implement subqueries and views.
