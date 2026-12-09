@@ -54,31 +54,31 @@ This collection organizes the uploaded SQL and PL/SQL exercises across six lab m
 
 ## 🖥️ Modules & Features Covered
 
-### 🏗️ Experiment 2: DDL Commands & Constraints
+### 🏗️ 1: DDL Commands & Constraints
 * Renaming columns, adding columns (`mobilenumber`, `DOB`, `designation`, `net_salary`), and creating tables
 * Enforcing `PRIMARY KEY`, `FOREIGN KEY` (`ON UPDATE CASCADE`, `ON DELETE CASCADE`), `NOT NULL`, `UNIQUE`, and `CHECK` constraints
 * Inserting sample rows into `Employee` and `Student_details`
 
-### ✏️ Experiment 3: DML Commands
+### ✏️ 2: DML Commands
 * Updating supplier addresses, doubling product availability, and calculating `total_sell_price`
 * Deleting records based on `GRADE` or doctor `specialization` and `first_name`
 * Labeling `Even` and `Odd` rows with `CASE WHEN`, filtering `2022` hires, counting `HR` employees, and sorting discounted prices
 
-### 📊 Experiment 4: Aggregate Functions, `GROUP BY` & `HAVING`
+### 📊 3: Aggregate Functions, `GROUP BY` & `HAVING`
 * Counting unique salespeople (`COUNT(DISTINCT salesman_id)`) and shortest email lengths
 * Grouping doctors by `Specialty` and `Gender`, and counting patient email domains
 * Grouping by `age` and `(age/5)*5` intervals with `HAVING` conditions, finding most common diagnosis, and filtering minimum category prices under `10`
 
-### 🔍 Experiment 5: Subqueries & Views
+### 🔍 4: Subqueries & Views
 * Finding maximum and minimum grades per subject using correlated subqueries
 * Comparing order amounts against the `2012-10-10` average and filtering department name lengths above average
 * Filtering customers by city, age, address, and calculated `salesman_id - 2001`
 
-### 🔗 Experiment 6: Joins
+### 🔗 5: Joins
 * Joining `salesman`, `customer`, and `orders` using `LEFT JOIN` and `JOIN` with filters on customer name, grade, purchase amount, and order range
 * Joining `patients`, `doctors`, `surgeries`, and `test_results` using `INNER JOIN` with date, `X-Ray` normal result, and `IS NULL` discharge filters
 
-### ⚙️ Experiment 7: PL/SQL – Variables, Control Structures & Loops
+### ⚙️ 6: PL/SQL – Variables, Control Structures & Loops
 * Greatest of two numbers using `IF`
 * Sum of first `n` natural numbers (e.g., `10` -> `55`) using a loop
 * Fibonacci sequence generation (e.g., `n = 7` -> `0, 1, 1, 2, 3, 5, 8`)
